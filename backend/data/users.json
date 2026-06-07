@@ -1,0 +1,130 @@
+[
+  {
+    "id": "USER-ADMIN",
+    "username": "admin",
+    "password": "$2a$10$0X8mo1n0D/wNQR1cMdHkDeOn3kkELyyR3x/tcjuZwlDN/NsDNauY.",
+    "name": "Administrateur",
+    "role": "admin",
+    "departments": []
+  },
+  {
+    "id": "USER-MNG",
+    "username": "mng",
+    "password": "mng123",
+    "name": "Responsable MNG",
+    "role": "responsable",
+    "departments": [
+      "MNG"
+    ]
+  },
+  {
+    "id": "USER-SMQ",
+    "username": "smq",
+    "password": "smq123",
+    "name": "Responsable SMQ",
+    "role": "responsable",
+    "departments": [
+      "SMQ"
+    ]
+  },
+  {
+    "id": "USER-HR",
+    "username": "hr",
+    "password": "hr123",
+    "name": "Responsable HR",
+    "role": "responsable",
+    "departments": [
+      "HR"
+    ]
+  },
+  {
+    "id": "USER-DLA",
+    "username": "dla",
+    "password": "dla123",
+    "name": "Responsable DLA",
+    "role": "responsable",
+    "departments": [
+      "DLA"
+    ]
+  },
+  {
+    "id": "USER-DAF",
+    "username": "daf",
+    "password": "$2a$10$zrIDd2knVOOdo1B0vVHp0eG9IA8sz7h9/Zm1rcfI8wIbvNGTAxqk6",
+    "name": "Responsable DAF",
+    "role": "responsable",
+    "departments": [
+      "DAF"
+    ]
+  },
+  {
+    "id": "USER-QC",
+    "username": "qc",
+    "password": "qc123",
+    "name": "Responsable QC",
+    "role": "responsable",
+    "departments": [
+      "QC"
+    ]
+  },
+  {
+    "id": "USER-HSE",
+    "username": "hse",
+    "password": "hse123",
+    "name": "Responsable HSE",
+    "role": "responsable",
+    "departments": [
+      "HSE"
+    ]
+  },
+  {
+    "id": "USER-PRO",
+    "username": "pro",
+    "password": "pro123",
+    "name": "Responsable PRO",
+    "role": "responsable",
+    "departments": [
+      "PRO"
+    ]
+  },
+  {
+    "id": "USER-REA",
+    "username": "rea",
+    "password": "rea123",
+    "name": "Responsable REA",
+    "role": "responsable",
+    "departments": [
+      "REA"
+    ]
+  },
+  {
+    "id": "USER-ACH",
+    "username": "ach",
+    "password": "ach123",
+    "name": "Responsable ACH",
+    "role": "responsable",
+    "departments": [
+      "ACH"
+    ]
+  },
+  {
+    "id": "USER-DOP",
+    "username": "dop",
+    "password": "dop123",
+    "name": "Responsable DOP",
+    "role": "responsable",
+    "departments": [
+      "DOP"
+    ]
+  },
+  {
+    "id": "USER-DTC",
+    "username": "dtc",
+    "password": "dtc123",
+    "name": "Responsable DTC",
+    "role": "responsable",
+    "departments": [
+      "DTC"
+    ]
+  }
+]
